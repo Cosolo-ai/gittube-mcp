@@ -1,0 +1,10 @@
+{
+  "name": "gittube",
+  "version": "1.3.0",
+  "description": "Alerts on GitHub projects that are taking off, each call graded in public 14 days later.",
+  "mcpServers": {
+    "gittube": {
+      "httpUrl": "https://gittube.ai/mcp"
+    }
+  }
+}
